@@ -43,8 +43,11 @@ module.exports = {
   ],
   onboarding: false,
   requireConfig: 'optional',
-  // Only command a repo-level postUpgradeTasks may run (customers-aws-image bumps its image tag when the base moves).
-  allowedCommands: ['^node scripts/bump-nginx-tag\\.js$'],
+  // The only commands a repo-level postUpgradeTasks may run: customers-aws-image bumps its image tag when the
+  // base moves; the services that pin the tofu tarballs' SHA-256 beside TOFU_VERSION rewrite those pins in
+  // the same commit (without it every tofu PR failed its build on sha256sum: gcp-cloud-storage#6,
+  // gcp-cloudsql-postgres#5 and #9).
+  allowedCommands: ['^node scripts/bump-nginx-tag\\.js$', '^node \\.github/scripts/bump-tofu-sha\\.js$'],
   dependencyDashboard: { enabled: false },
 
   // Only the managers below. No npm, no go.mod, no docker FROM: those layers are
