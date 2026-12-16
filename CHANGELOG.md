@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.1](https://github.com/nullplatform/actions-nullplatform/compare/v1.14.0...v1.14.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **renovate:** allow the tofu checksum postUpgradeTask ([#188](https://github.com/nullplatform/actions-nullplatform/issues/188)) ([9878d8d](https://github.com/nullplatform/actions-nullplatform/commit/9878d8d507ecf9d3a93e71eedf4d9f31c4340ac9))
+
 ## [1.14.0](https://github.com/nullplatform/actions-nullplatform/compare/v1.13.1...v1.14.0) (2026-11-20)
 
 
